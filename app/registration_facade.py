@@ -64,8 +64,4 @@ class EventRegistrationFacade:
         self.notifier.send(recipient, f"Registration #{registration_id} has been cancelled.")
         return {"registration_id": registration_id, "status": "CANCELLED"}
 # Verified duplicate booking and capacity guards after PR review
-<<<<<<< HEAD
 # Notification strategy hook attached
-=======
-# Main branch registration audit note
->>>>>>> main
