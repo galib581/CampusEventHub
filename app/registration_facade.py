@@ -63,3 +63,4 @@ class EventRegistrationFacade:
         self.db.conn.commit()
         self.notifier.send(recipient, f"Registration #{registration_id} has been cancelled.")
         return {"registration_id": registration_id, "status": "CANCELLED"}
+# Verified duplicate booking and capacity guards after PR review
